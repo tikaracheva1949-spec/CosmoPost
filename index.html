@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="КосмоПочта — быстрая, безопасная и простая доставка малых грузов с помощью роботов и дронов. Рассчитайте доставку онлайн.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0B1F3A">
+  <title>КосмоПочта — быстрая и безопасная доставка малых грузов</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="КосмоПочта — на главный экран" data-sound-click>
+        <img src="images/logo.svg" alt="КосмоПочта" width="480" height="112">
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Открыть меню">
+        <span class="mobile-toggle__line" aria-hidden="true"></span>
+        <span class="mobile-toggle__line" aria-hidden="true"></span>
+        <span class="mobile-toggle__line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Основная навигация">
+        <a href="#about" data-sound-click>О компании</a>
+        <a href="#services" data-sound-click>Преимущества</a>
+        <a href="#cases" data-sound-click>Кейсы</a>
+        <a href="#order" data-sound-click>Заказать</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true" aria-label="Отключить звук" title="Отключить звук">
+          <svg class="sound-toggle__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"></path>
+            <path class="sound-wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+          </svg>
+          <span class="sound-toggle__text" id="soundToggleText">Звук включён</span>
+        </button>
+        <button class="btn btn-primary header-cta" type="button" data-open-modal>Рассчитать доставку</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="order" aria-labelledby="heroTitle">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Технологическая доставка · КосмоПочта</p>
+          <h1 id="heroTitle">Малые грузы. <span>Большая скорость.</span></h1>
+          <p class="hero-lead">
+            Мы доставляем документы, посылки и небольшое оборудование с помощью роботов и дронов.
+            Быстрый маршрут, защищённая перевозка и заказ без лишних форм — от точки А до точки Б.
+          </p>
+          <div class="hero-benefits" aria-label="Ключевые преимущества">
+            <span class="benefit-chip">Скорость</span>
+            <span class="benefit-chip">Безопасность</span>
+            <span class="benefit-chip">Простота заказа</span>
+          </div>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large" type="button" data-open-modal>Рассчитать доставку</button>
+            <a class="btn btn-secondary btn-large" href="#cases" data-sound-click>Посмотреть кейсы</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="images/hero.svg"
+            alt="Дроны и малые роботы доставляют небольшие посылки к городскому дому"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          >
+          <div class="hero-status" aria-hidden="true">
+            <span class="hero-status__pulse"></span>
+            <span>Маршрут активен</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-about" id="about" aria-labelledby="aboutTitle">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow eyebrow-cyan">О компании</p>
+          <h2 id="aboutTitle">КосмоПочта — технологии, чтобы мелочи не тормозили ваш бизнес</h2>
+          <p>
+            КосмоПочта объединяет небольшие автономные роботы и дроны в сервис доставки для городских офисов,
+            магазинов, сервисных точек и частных адресов. Мы берём на себя маршрут, подачу и бережную передачу груза,
+            а вы получаете нужные вещи там, где они нужны, и когда они нужны.
+          </p>
+          <p class="about-energy">
+            <strong>Энергичный темп без компромиссов:</strong> скорость привычных курьеров, безопасность аккуратной перевозки
+            и простота заказа в одном понятном сценарии.
+          </p>
+        </div>
+
+        <ol class="process-list" aria-label="Как проходит заказ">
+          <li>
+            <span class="process-number">01</span>
+            <div><h3>Укажите маршрут</h3><p>Откуда забрать и куда доставить.</p></div>
+          </li>
+          <li>
+            <span class="process-number">02</span>
+            <div><h3>Опишите груз</h3><p>Вес, содержимое и важные детали.</p></div>
+          </li>
+          <li>
+            <span class="process-number">03</span>
+            <div><h3>Получите расчёт</h3><p>Куратор подготовит условия доставки.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-services" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Преимущества</p>
+          <h2 id="servicesTitle">Скорость, безопасность и простота — в каждом рейсе</h2>
+          <p>Три причины заказывать малую доставку у КосмоПочты, а не отвлекать команду или ждать обычный курьер.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card advantage-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2 4.5 13h6L11 22l8.5-12h-6L13 2z"></path>
+              </svg>
+            </div>
+            <h3>Скорость без пробок</h3>
+            <p>Небольшие роботы и дроны выбирают короткие маршруты и не застревают в городских пробках. Статус пути понятен без лишних звонков.</p>
+            <ul class="card-points">
+              <li>Быстрая подача</li>
+              <li>Короткое время в пути</li>
+              <li>Приоритетные срочные заказы</li>
+            </ul>
+          </article>
+
+          <article class="card advantage-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3 4 7v5c0 4.6 3.2 7.7 8 9 4.8-1.3 8-4.4 8-9V7l-8-4z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Безопасность груза</h3>
+            <p>Защищённое отсеки, аккуратная посадка и контроль маршрута снижают риск повреждений. Роботы не входят в опасные или неподходящие зоны.</p>
+            <ul class="card-points">
+              <li>Бережная перевозка</li>
+              <li>Безопасные зоны приёма</li>
+              <li>Контроль состояния груза</li>
+            </ul>
+          </article>
+
+          <article class="card advantage-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 4h14v4H5zM7 8v11h10V8M10 12h4"></path>
+                <path d="M12 4v4"></path>
+              </svg>
+            </div>
+            <h3>Простота заказа</h3>
+            <p>Не нужно выбирать транспорт, согласовывать мелочи и заполнять десятки полей. Укажите маршрут и груз — куратор сделает остальное.</p>
+            <ul class="card-points">
+              <li>Короткая форма</li>
+              <li>Понятный сценарий</li>
+              <li>Сопровождение куратора</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cases" id="cases" aria-labelledby="casesTitle">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Кейсы</p>
+          <h2 id="casesTitle">Кому помогает КосмоПочта</h2>
+          <p>Примеры задач для малой быстрой доставки. Конкретные условия и стоимость куратор подтверждает для вашего маршрута.</p>
+        </div>
+
+        <div class="cards cases-grid">
+          <article class="card case-card">
+            <div class="case-meta">
+              <span>Кейс 01</span>
+              <span class="case-tag">Ритейл</span>
+            </div>
+            <h3>Сеть кофеен: расходники между точками</h3>
+            <p>
+              Небольшие партии упаковки, сиропов и сервисных наборов перемещаются между соседними точками.
+              Вместо отдельной поездки курьера срочная партия отправляется одной компактной заявкой.
+            </p>
+            <div class="case-result"><strong>Результат:</strong> быстрее устранить дефицит на точке без задержки основной доставки.</div>
+          </article>
+
+          <article class="card case-card">
+            <div class="case-meta">
+              <span>Кейс 02</span>
+              <span class="case-tag">Сервис</span>
+            </div>
+            <h3>Сервисный центр: срочные запчасти</h3>
+            <p>
+              Мастер получает маленькую деталь или заменяемый модуль для ремонта. Груз не ждёт общей товарной партии,
+              а едет отдельным небольшим рейсом.
+            </p>
+            <div class="case-result"><strong>Результат:</strong> быстрее вернуть устройство клиенту в рабочем состоянии.</div>
+          </article>
+
+          <article class="card case-card">
+            <div class="case-meta">
+              <span>Кейс 03</span>
+              <span class="case-tag">Офисы</span>
+            </div>
+            <h3>Магазин и офис: заказы клиентов</h3>
+            <p>
+              Небольшие заказы из точки продаж или регионального офиса направляются клиентам в течение рабочего дня.
+              Куратор уточняет зону доставки, вес и безопасную точку передачи.
+            </p>
+            <div class="case-result"><strong>Результат:</strong> больше заказов доставлено без перегрузки команды.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section" aria-labelledby="ctaTitle">
+      <div class="container cta-panel">
+        <div>
+          <p class="eyebrow eyebrow-cyan">Основное действие</p>
+          <h2 id="ctaTitle">Каков ваш маршрут?</h2>
+          <p>Заполните короткую форму. КосмоПочта подготовит расчёт доставки через куратора — без лишних прямых контактов на странице.</p>
+        </div>
+        <button class="btn btn-primary btn-large" type="button" data-open-modal>Рассчитать доставку</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="logo logo-footer" href="#top" aria-label="КосмоПочта — на главный экран" data-sound-click>
+          <img src="images/logo.svg" alt="КосмоПочта" width="480" height="112">
+        </a>
+        <p>Технологический сервис доставки малых грузов с помощью роботов и дронов.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#about" data-sound-click>О компании</a>
+        <a href="#services" data-sound-click>Преимущества</a>
+        <a href="#cases" data-sound-click>Кейсы</a>
+        <button class="footer-link" type="button" data-open-modal>Рассчитать доставку</button>
+      </nav>
+    </div>
+    <div class="container footer-curator">
+      <p>
+        Передача заявки идёт через куратора. Куратор получает данные формы, уточняет условия и подготовит расчёт;
+        прямые контакты компании на сайте не публикуются.
+      </p>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="orderModal" aria-labelledby="modalTitle" aria-describedby="modalDescription modalCuratorNote">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">КосмоПочта</p>
+          <h2 id="modalTitle">Рассчитать доставку</h2>
+        </div>
+        <button class="modal-close" type="button" id="modalClose" aria-label="Закрыть форму" data-close-modal data-sound-click>×</button>
+      </div>
+
+      <p class="modal-description" id="modalDescription">
+        Укажите маршрут и груз. Заявка будет передана куратору, который уточнит детали и подготовит расчёт.
+      </p>
+
+      <form id="orderForm" class="order-form" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="applicantName">Имя <span aria-hidden="true">*</span></label>
+            <input id="applicantName" name="name" type="text" autocomplete="name" maxlength="120" required placeholder="Как к вам обращаться">
+          </div>
+
+          <div class="form-field">
+            <label for="applicantContact">Контакт для связи <span aria-hidden="true">*</span></label>
+            <input id="applicantContact" name="contact" type="text" autocomplete="tel email" maxlength="200" required placeholder="Телефон или e-mail">
+          </div>
+
+          <div class="form-field form-field-wide">
+            <label for="origin">Откуда забрать <span aria-hidden="true">*</span></label>
+            <input id="origin" name="origin" type="text" maxlength="300" required placeholder="Адрес, офис или точка приёма">
+          </div>
+
+          <div class="form-field form-field-wide">
+            <label for="destination">Куда доставить <span aria-hidden="true">*</span></label>
+            <input id="destination" name="destination" type="text" maxlength="300" required placeholder="Адрес, офис или безопасная точка передачи">
+          </div>
+
+          <div class="form-field">
+            <label for="weight">Вес груза, кг <span aria-hidden="true">*</span></label>
+            <input id="weight" name="weight" type="number" inputmode="decimal" min="0.1" max="30" step="0.1" value="1" required>
+          </div>
+
+          <div class="form-field">
+            <label for="details">Что нужно доставить</label>
+            <input id="details" name="details" type="text" maxlength="2000" placeholder="Например, документы или небольшая посылка">
+          </div>
+        </div>
+
+        <div class="estimate" aria-labelledby="estimateTitle">
+          <div class="estimate__head">
+            <div>
+              <p class="eyebrow eyebrow-cyan">Мгновенный расчёт</p>
+              <h3 id="estimateTitle">Ориентировочное время в пути</h3>
+            </div>
+            <div class="mode-switch" role="group" aria-label="Способ доставки">
+              <button class="mode-switch__btn is-active" type="button" data-mode="robot" aria-pressed="true" data-sound-click>Робот</button>
+              <button class="mode-switch__btn" type="button" data-mode="drone" aria-pressed="false" data-sound-click>Дрон</button>
+            </div>
+          </div>
+
+          <div class="estimate__grid">
+            <div class="form-field">
+              <label for="distance">Расстояние, км <span aria-hidden="true">*</span></label>
+              <input id="distance" name="distance" type="number" inputmode="decimal" min="0.5" max="50" step="0.5" value="5" required>
+            </div>
+            <div class="estimate__result" role="status" aria-live="polite">
+              <span class="estimate__value" id="estimateValue">—</span>
+              <span class="estimate__hint" id="estimateHint">Укажите расстояние от 0,5 до 50 км</span>
+            </div>
+          </div>
+
+          <input type="hidden" name="mode" id="modeInput" value="robot">
+          <p class="estimate__footnote">Расчёт ориентировочный. Куратор подтвердит маршрут и точные условия доставки.</p>
+        </div>
+
+        <p class="form-note" id="modalCuratorNote">
+          Передача заявки идёт через куратора. Здесь нет прямых контактов компании; куратор свяжется с вами через указанный вами контакт.
+          <span class="demo-note" id="demoNote">В статической версии заявка сохраняется в браузере.</span>
+        </p>
+
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+        <div class="form-actions">
+          <button class="btn btn-secondary" type="button" data-close-modal data-sound-click>Отмена</button>
+          <button class="btn btn-primary" type="submit" id="submitButton">Рассчитать доставку</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+</body>
+</html>
